@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sathwik Polu | Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+background:#000;
+color:#ffffff;
+line-height:1.6;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#111;
+padding:12px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+border-bottom:1px solid #333;
+}
+
+header h2{
+color:#ffffff;
+font-size:20px;
+letter-spacing:1px;
+}
+
+nav a{
+color:#ccc;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#fff;
+}
+
+/* SECTIONS */
+section{
+padding:60px 40px;
+max-width:1000px;
+margin:auto;
+}
+
+#home{
+margin-top:80px;
+}
+
+/* HERO */
+.hero{
+max-width:800px;
+}
+
+.hero h1{
+font-size:36px;
+margin-bottom:8px;
+color:#fff;
+}
+
+.hero h3{
+color:#aaa;
+margin-bottom:10px;
+font-size:18px;
+}
+
+.hero p{
+font-size:14px;
+margin-bottom:15px;
+color:#bbb;
+}
+
+/* BUTTONS */
+.btn{
+display:inline-block;
+padding:8px 18px;
+margin:6px 6px 0 0;
+border-radius:4px;
+text-decoration:none;
+font-size:13px;
+color:#fff;
+background:#333;
+transition:.3s;
+border:1px solid #444;
+}
+
+.btn:hover{
+background:#555;
+}
+
+/* HEADINGS */
+h1{
+font-size:24px;
+margin-bottom:20px;
+color:#fff;
+border-bottom:1px solid #333;
+padding-bottom:5px;
+}
+
+h2{
+font-size:16px;
+margin-bottom:8px;
+color:#ddd;
+}
+
+/* CARDS */
+.card{
+background:#1a1a1a;
+padding:18px;
+border-radius:6px;
+margin-bottom:20px;
+border:1px solid #2a2a2a;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+border:1px solid #555;
+}
+
+ul{
+margin-left:18px;
+font-size:14px;
+color:#ccc;
+}
+
+p{
+font-size:14px;
+color:#bbb;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:15px;
+background:#111;
+font-size:12px;
+border-top:1px solid #333;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+header{
+flex-direction:column;
+align-items:flex-start;
+}
+nav{
+margin-top:10px;
+}
+.hero{
+text-align:left;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Sathwik Polu</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#summary">Summary</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>Sathwik Polu</h1>
+<h3><span id="typing"></span></h3>
+<p>Hyderabad, India | Open to Relocation</p>
+<a href="Sathwik_Polu_Resume.pdf" download class="btn">Resume</a>
+<a href="https://github.com/" target="_blank" class="btn">GitHub</a>
+<a href="https://linkedin.com/in/sathwik-polu-41716b236" target="_blank" class="btn">LinkedIn</a>
+</section>
+
+<section id="summary">
+<h1>Professional Summary</h1>
+<p>
+Entry-level Software Engineer with strong foundations in programming, data structures, and software development principles. 
+Experienced in designing, developing, and deploying end-to-end product solutions using Python, SQL, and basic JavaScript. 
+Strong understanding of SDLC, debugging, testing, and scalable application development.
+</p>
+</section>
+
+<section id="skills">
+<h1>Technical Skills</h1>
+
+<div class="card">
+<b>Programming & Databases:</b>
+<ul>
+<li>Python</li>
+<li>SQL</li>
+<li>MySQL</li>
+</ul>
+</div>
+
+<div class="card">
+<b>Data Libraries:</b>
+<ul>
+<li>Pandas</li>
+<li>NumPy</li>
+</ul>
+</div>
+
+<div class="card">
+<b>Visualization:</b>
+<ul>
+<li>Power BI (DAX, Data Modeling)</li>
+<li>Tableau</li>
+<li>Excel (Pivot, XLOOKUP, INDEX-MATCH)</li>
+</ul>
+</div>
+
+<div class="card">
+<b>Other Tools:</b>
+<ul>
+<li>Flask</li>
+<li>Git</li>
+</ul>
+</div>
+
+</section>
+
+<section id="projects">
+<h1>Projects</h1>
+
+<div class="card">
+<h2>Player Performance Analysis & PVI</h2>
+<ul>
+<li>Cleaned 2,000+ IPL records (2021–2025)</li>
+<li>Developed Player Value Index (PVI)</li>
+<li>Built interactive Power BI dashboards</li>
+<li>Reduced manual effort by 30%</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Disease Prediction System</h2>
+<ul>
+<li>Preprocessed healthcare records</li>
+<li>Built Decision Tree ML model</li>
+<li>Achieved 85% accuracy</li>
+<li>Deployed using Flask</li>
+</ul>
+</div>
+
+</section>
+
+<section id="education">
+<h1>Education</h1>
+<p><b>B.Tech – CSE</b> | SR University | CGPA: 7.53</p>
+<p>Intermediate (MPC): 89.4%</p>
+<p>SSC: 87%</p>
+
+<h2>Certifications</h2>
+<ul>
+<li>IBM – Data Analysis with Python</li>
+<li>IBM – SQL & Relational Databases</li>
+<li>CISCO – Data Science Essentials</li>
+</ul>
+
+<h2>Strengths</h2>
+<ul>
+<li>Strong analytical skills</li>
+<li>Communication</li>
+<li>Team collaboration</li>
+<li>Adaptability</li>
+</ul>
+</section>
+
+<section id="contact">
+<h1>Contact</h1>
+<p>Email: sathwikpolu09@gmail.com</p>
+<p>Phone: +91 7702603656</p>
+</section>
+
+<footer>
+© 2026 Sathwik Polu
+</footer>
+
+<script>
+const roles=["Software Engineer","Data Analyst","ML Enthusiast"];
+let i=0,j=0,isDeleting=false;
+
+function type(){
+let current=roles[i];
+if(!isDeleting){
+document.getElementById("typing").textContent=current.substring(0,j++);
+if(j>current.length){isDeleting=true;setTimeout(type,800);return;}
+}else{
+document.getElementById("typing").textContent=current.substring(0,j--);
+if(j==0){isDeleting=false;i=(i+1)%roles.length;}
+}
+setTimeout(type,80);
+}
+type();
+</script>
+
+</body>
+</html>
